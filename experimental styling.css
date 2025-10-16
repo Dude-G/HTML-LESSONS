@@ -1,0 +1,15 @@
+#id1{
+    background-color: darkblue;
+}
+#id2{
+    background-color: blue;
+}
+#id3{
+    background-color: yellow;
+}
+#id4{
+    
+    width: 33%;  
+    display: inline-block;
+    overflow: auto;
+}

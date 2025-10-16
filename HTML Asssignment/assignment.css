@@ -1,0 +1,30 @@
+#Stanlee{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+    text-align: center;
+    color: silver;
+
+}
+.Stan{
+font-size: x-large;
+font-family: 'Times New Roman', Times, serif;
+}
+.img{
+    text-align: center;
+    
+    
+}
+body{
+    background: rgb(26, 73, 88);
+}
+
+table, th, td {
+  border:1px solid silver;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+img {
+  width: 500px;
+  height: 300px;
+}
