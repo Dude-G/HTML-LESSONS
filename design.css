@@ -10,3 +10,11 @@
         color: mintcream;
         
     }
+    p.center {
+  text-align: center;
+  color: red;
+}
+
+*{
+    box-sizing: border-box;
+}
